@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/vergissberlin/railwayapp-mqtt/compare/v0.2.3...v0.2.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* pin docker-compose Mosquitto image to 2.1.4-alpine ([0c1af5f](https://github.com/vergissberlin/railwayapp-mqtt/commit/0c1af5f86772e5a173e037f2a2db0982442fbf3c))
+
 ## [0.2.3](https://github.com/vergissberlin/railwayapp-mqtt/compare/v0.2.2...v0.2.3) (2026-11-30)
 
 
