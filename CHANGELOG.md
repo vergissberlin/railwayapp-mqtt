@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/vergissberlin/railwayapp-mqtt/compare/v0.2.2...v0.2.3) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update eclipse-mosquitto docker tag to v2.1.4 ([#15](https://github.com/vergissberlin/railwayapp-mqtt/issues/15)) ([5c0dcb7](https://github.com/vergissberlin/railwayapp-mqtt/commit/5c0dcb7a298b0c2830c6bca677556645daf382d3))
+
 ## [0.2.2](https://github.com/vergissberlin/railwayapp-mqtt/compare/v0.2.1...v0.2.2) (2026-10-28)
 
 
